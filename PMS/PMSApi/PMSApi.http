@@ -1,0 +1,6 @@
+@PMSApi_HostAddress = http://localhost:5152
+
+# GET {{PMSApi_HostAddress}}/weatherforecast/
+# Accept: application/json
+
+###

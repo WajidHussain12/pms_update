@@ -1,0 +1,18 @@
+<Solution>
+  <Folder Name="/Src/" />
+  <Folder Name="/Src/Core/">
+    <Project Path="Application/Application.csproj" />
+    <Project Path="Domain/Domain.csproj" />
+  </Folder>
+  <Folder Name="/Src/Infrastructure/">
+    <Project Path="Infrastructure/Infrastructure.csproj" />
+    <Project Path="Persistence/Persistence.csproj" />
+  </Folder>
+  <Folder Name="/Src/Presentation/" />
+  <Folder Name="/Src/Presentation/Api/">
+    <Project Path="PMSApi/PMSApi.csproj" />
+  </Folder>
+  <Folder Name="/Src/Presentation/Web/">
+    <Project Path="PMSWebApp/PMSWebApp.csproj" />
+  </Folder>
+</Solution>

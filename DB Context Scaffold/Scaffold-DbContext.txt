@@ -1,0 +1,5 @@
+Scaffold-DbContext "server=172.16.0.10;database=lcs_pms;uid=erpapp;pwd=...;SslMode=none;" Pomelo.EntityFrameworkCore.MySql -OutputDir "../../Core/Domain/Entities/lcs_pms" -ContextDir "Context" -Namespace "PMS.Domain.Entities.lcs_pms" -ContextNamespace "PMS.Infrastructure.Persistence.Context" -Context PmsDbContext -Force
+
+
+
+Scaffold-DbContext "server=172.16.0.10;database=lcs_user;uid=erpapp;pwd=...;SslMode=none;" Pomelo.EntityFrameworkCore.MySql -OutputDir "../../Core/Domain/Entities/lcs_user" -ContextDir "Context" -Namespace "PMS.Domain.Entities.lcs_user" -ContextNamespace "PMS.Infrastructure.Persistence.Context" -Context AuthDbContext -Force

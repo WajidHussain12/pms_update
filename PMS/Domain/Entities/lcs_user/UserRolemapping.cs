@@ -1,0 +1,23 @@
+﻿using System;
+using System.Collections.Generic;
+
+namespace PMS.Domain.Entities.lcs_user;
+
+public partial class UserRolemapping
+{
+    public int Id { get; set; }
+
+    public int UserId { get; set; }
+
+    public int RoleId { get; set; }
+
+    public ulong? IsActive { get; set; }
+
+    public int? CreatedBy { get; set; }
+
+    public DateTime? CreatedDate { get; set; }
+
+    public int? UpdatedBy { get; set; }
+
+    public DateTime? UpdationDate { get; set; }
+}
